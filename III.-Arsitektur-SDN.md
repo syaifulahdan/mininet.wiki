@@ -1,0 +1,3 @@
+Pada awalnya SDN dibangun untuk memfasilitasi inovasi dan program kontrol sederhana dari suatu data network. Seperti pada gambar 1, pemisahan antara forwarding hardware dari control logic memungkinkan suatu deployment yang lebih mudah antara protocol dan aplikasi, network visualization dan manajemen, konsolidasi dari berbagai middleboxes (seperti firewall, Network Address Translator, Intrusion Detection Systems, dll) ke dalam software control
+
+![](https://github.com/syaifulahdan/mininet/blob/master/image/fig1.JPG)
