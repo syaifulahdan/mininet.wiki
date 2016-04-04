@@ -16,3 +16,16 @@ OpenFlow: Seperti ForCES, OpenFlow juga menstandarisasi pertukaran informasi ant
 • Suatu set yang berisi instruksi atau tindakan, yang kemudian akan diterapkan pada sebuah match dan juga mengatur bagaimana cara mencocokkan paket-paket tersebut.
 
 ![](https://github.com/syaifulahdan/mininet/blob/master/image/fig2.JPG)
+
+Setelah paket tiba di sebuah OpenFlow switch, field header paket tersebut akan diekstrak dan dicocokkan kembali dengan porsi matching fields dari flow table entries. Jika entry yang cocok ditemukan, switch akan mengaplikasikan set intruksi atau tindakan yang tepat sesuai dengan match flow entries. Jika flow table menemukan prosedur yang bukan merupakan hasil dari pencocokan, maka tindakan yang akan diambil oleh switch akan bergantung pada instruksi dari “table-miss” flow entry. Setiap flow table harus berisi table-miss entry yang digunakan untuk menangani tabel yang hilang, untuk menspesifikasikan suatu set tindakan yang dapat diambil ketika tidak ditemukan pencocokan terhadap paket yang diterima seperti : dropping paket, meneruskan proses pencocokan ke flow table berikutnya atau meneruskan paket menuju controller melalui kanal OpenFlow.
+
+Komunikasi antara controller dan switch berlangsung via protokol OpenFlow dimana suatu set pesan dapat dipertukarkan diantara entitas ini melalui suatu channel yang aman. Dengan menggunakan protokol OpenFlow, sebuah remote controller bisa menambahkan, meng-update atau menghapus flow entries dari flow table switch.
+
+Discussion: Perbedaan mendasar antara ForCES dan OpenFlow adalah pada model forwarding yang digunakan. Forwarding model yang digunakan oleh ForCES bergantung pada Logical Function Block (LFB), sedangkan OpenFlow menggunakan flow table. Hal yang dapat dilakukan oleh OpenFlow salah satunya adalah mengkombinasikan aliran (flow) dalam memberikan fleksibiltas dan control yang lebih baik untuk tujuan manajemen, administrasi dan pengembangan jaringan. Pada ForCES, kombinasi dari beberapa LFB yang berbeda juga dapat digunakan untuk tujuan yang sama.
+
+Yang harus dingat, ForCES tidak menggunakan model SDN yang sama seperti yang digunakan oleh OpenFlow, tetapi dapat digunakan untuk mencapai tujuan yang sama dengan mengimplementasikan beberapa fungsi yang serupa.
+B. Forwarding Device
+
+Infrastruktur pokok dari network terdiri dari beberapa jenis peralatan physical network yang berbeda, atau yang biasa disebut dengan forwarding devices seperti router, switches, virtual switches, wireless access point, dll. Dalam SDN, beberapa devices sering direpresentasikan sebagai dasar forwarding hardware yang dapat diakses melalui open interface pada layer abstraksi. Posisi switch dalam terminologi SDN dapat diilustrasikan seperti gambar di bawah ini: 
+
+![](https://github.com/syaifulahdan/mininet/blob/master/image/fig3.JPG)
