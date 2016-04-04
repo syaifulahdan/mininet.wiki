@@ -90,3 +90,8 @@ Aspek yang terpenting dari SDN adalah hubungan antara data-plane dan control-pla
 
 E. Northbound Communication : Controller-Service
 Managemen Eksternal sitem atau biasa dikenal dengan Network Service mungkin ingin mengetahui informasi tentang Underlying Network atau mengontrol perilaku jaringan atau policy. Selain itu juga kontroler perlu untuk berkomunikasi satu dan yang lainnya dengan berbagai alasan. Contoh misalnya pengendalian control aplikasi internal mungkin perlu memesan resource di beberapa domain control atau kontroler “Primer” untuk berbagi informasi policy dengan backup, dll. Tidak seperti controller-switch, tidak ada standar yang diterima untuk berinteraksi dengan northbound dan mereka mengimpelementasikan dengan ad hoc untuk aplikasi tertentu.
+
+![](https://github.com/syaifulahdan/mininet/blob/master/image/fig5.JPG)
+
+**F. Standardization efforts**
+Baru-baru ini, beberapa organisasi Standarisasi telah memberikan lampu akan menuju ke konsep SDN. Sebagai contoh, yang telah disebutkan sebelumnya, seperti organisasi IETF’s Forwarding and Control Element Seperation (ForCES) telah bekerja pada standarisasi dimana interface dan protocol yang bertujuan pada pemusatan control jaringan dan abstrakisasi network infrastructure. Open Network Foundation (ONF) mencoba untuk mengstandarisasi protocol OpenFLow. Dan masih banyak lagi organisasi lainnya. Mereka melakukan pekerjaan penting yaitu berkoordinasi untuk mengembakan standar yang adan atau membuat sesuatu yang baru. Ini bertujuan untuk memfasilitasi kelancaran transisi dari warisan network technology menjadi suatu protocol dan arsitektur yang baru. 
