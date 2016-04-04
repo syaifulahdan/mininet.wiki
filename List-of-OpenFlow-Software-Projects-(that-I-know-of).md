@@ -1,11 +1,3 @@
-  <center><h2>List of OpenFlow Software Projects (that I know of)</h2></center>
-      <hr/>
-
-<p>(I am trying to keep a running list of all OpenFlow-related software
-projects where either the bits or the source are available online.  If
-you know of one that I'm missing, please e-mail me and I'll include
-it)</p>
-
 <b>Switch Software and Stand-Alone OpenFlow Stacks</b>
 <br>
 <br>
