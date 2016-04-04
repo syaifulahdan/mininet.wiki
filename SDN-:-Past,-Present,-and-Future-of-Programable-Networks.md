@@ -1,14 +1,7 @@
-Mininet An Instant Virtual Network on your Laptop (or other PC
+ Software-Defined Networking : Past, Present, and Future of Programable Networks
+ By : Bruno Astuto A. Nunes, Marc Mendonca, Xuan-Nam Nguyen, Katia Obraczka, and Thierry Turletti 
 
-Mininet creates a realistic virtual network, running real kernel, switch and application code, on a single machine (VM, cloud or native), in seconds, with a single command: Because you can easily interact with your network using the Mininet CLI (and API), customize it, share it with others, or deploy it on real hardware, Mininet is useful for development, teaching, and research.
 
-Mininet is also a great way to develop, share, and experiment with OpenFlow and Software-Defined Networking systems.
+I. Pendahuluan
 
-Mininet is actively developed and supported, and is released under a permissive BSD Open Source license. We encourage you to contribute code, bug reports/fixes, documentation, and anything else that can improve the system! source : http://mininet.org/
-
-Resource :
--  http://mininet.org/blog/
--  http://techandtrains.com/category/miniedit/
--  http://www.brianlinkletter.com/
--  http://www.cs.kent.edu/~mallouzi/Software%20Defined%20Networking/
--  https://www.coursera.org/course/sdn1
+Jaringan Komputer sebenarnya di bangun dari banyak device seperti router, switch and berbagai jenis middleboxes (yaitu perangkat yang manipulasi lalu lintas yang bertujuan untuk selain dari meneruskan paket, seperti firewall) dengan banyak protokol kompleks yang diimplementasikan. Operator jaringan memiliki tanggung jawab untuk mengkonfigurasi kebijakan untuk menanggapi berbagai kondisi jaringan dan aplikasi dan mereka harus secara manual mengubah konfigurasi tingkat tinggi ke konfigurasi tingkat rendah bersamaan dengan beradaptasi pada perubahan kondisi jaringan. manajemen jaringan dan kinerja tuning cukup menantang dan rawan kesalahan. Ide dari programmable networks bersumber dari untuk memfasilitasi evolusi dari jaringan. Secara khusus, Software Defined Networking (SDN) merupakan paradigma jaringan baru dimana hardware forwarding di pisah dengan controlnya. Di SDN, kecerdasan jaringan terpusat pada controler yang berbasis software, dan device network menjadi forwarding paket dimana dapat di program melalui open interface (misalnya ForCES, OpenFlow, dll).
